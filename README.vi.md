@@ -143,4 +143,4 @@ agentforge/
 
 ## Giấy phép
 
-[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong
+[PolyForm Noncommercial 1.0.0](LICENSE) © 2026 J Tuong. Thành phần bên thứ ba giữ giấy phép riêng, liệt kê trong [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
