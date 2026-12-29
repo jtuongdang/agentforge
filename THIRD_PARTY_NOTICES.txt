@@ -1,0 +1,187 @@
+THIRD-PARTY NOTICES
+AgentForge
+
+AgentForge uses the third-party components listed below. Each one stays under its
+own license, which applies instead of the license in the LICENSE file. The
+license names come from the package registries and were checked on
+30 December 2026. If this list and a component's own license differ, the
+component's own license applies.
+
+The list covers components this repository uses directly. Those components
+bring in others, which are recorded in the lock files or resolved during
+installation.
+
+==============================================================================
+PLEASE READ FIRST
+==============================================================================
+
+Nuitka is used only to compile the desktop backend. It is licensed under
+AGPL-3.0. Its Runtime Library Exception covers the programs it compiles, so
+that they can keep a different license:
+
+    https://github.com/Nuitka/Nuitka/blob/4.3.5/LICENSE.txt
+    https://github.com/Nuitka/Nuitka/blob/4.3.5/LICENSE-RUNTIME.txt
+
+==============================================================================
+COMPONENTS
+==============================================================================
+
+Microsoft.AspNetCore.Authentication.OpenIdConnect 8.0.34
+    License: MIT
+    Source:  https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.OpenIdConnect
+
+MongoDB.Driver 3.13.0
+    License: Apache-2.0
+    Source:  https://www.nuget.org/packages/MongoDB.Driver
+
+cryptography ==49.0.0
+    License: Apache-2.0 OR BSD-3-Clause
+    Source:  https://pypi.org/project/cryptography/
+
+fastapi ==0.121.3
+    License: MIT
+    Source:  https://pypi.org/project/fastapi/
+
+httpx ==0.28.1
+    License: BSD-3-Clause
+    Source:  https://pypi.org/project/httpx/
+
+keyring ==25.7.0
+    License: MIT
+    Source:  https://pypi.org/project/keyring/
+
+Nuitka ==4.3.5
+    License: AGPL-3.0
+    Source:  https://pypi.org/project/Nuitka/
+
+pydantic ==2.12.4
+    License: MIT
+    Source:  https://pypi.org/project/pydantic/
+
+uvicorn ==0.38.0
+    License: BSD-3-Clause
+    Source:  https://pypi.org/project/uvicorn/
+
+libc 0.2.191
+    License: MIT OR Apache-2.0
+    Source:  https://crates.io/crates/libc
+
+log 0.4
+    License: MIT OR Apache-2.0
+    Source:  https://crates.io/crates/log
+
+serde 1.0
+    License: MIT OR Apache-2.0
+    Source:  https://crates.io/crates/serde
+
+serde_json 1.0
+    License: MIT OR Apache-2.0
+    Source:  https://crates.io/crates/serde_json
+
+tauri 2.12.5
+    License: Apache-2.0 OR MIT
+    Source:  https://crates.io/crates/tauri
+
+tauri-plugin-dialog 2
+    License: Apache-2.0 OR MIT
+    Source:  https://crates.io/crates/tauri-plugin-dialog
+
+tauri-plugin-log 2
+    License: Apache-2.0 OR MIT
+    Source:  https://crates.io/crates/tauri-plugin-log
+
+tauri-plugin-shell 2
+    License: Apache-2.0 OR MIT
+    Source:  https://crates.io/crates/tauri-plugin-shell
+
+@tauri-apps/api ^2.12.4
+    License: Apache-2.0 OR MIT
+    Source:  https://www.npmjs.com/package/@tauri-apps/api
+
+@tauri-apps/plugin-dialog ^2.8.4
+    License: MIT OR Apache-2.0
+    Source:  https://www.npmjs.com/package/@tauri-apps/plugin-dialog
+
+@tauri-apps/plugin-shell ^2.6.0
+    License: MIT OR Apache-2.0
+    Source:  https://www.npmjs.com/package/@tauri-apps/plugin-shell
+
+qrcode.react ^4.2.0
+    License: ISC
+    Source:  https://www.npmjs.com/package/qrcode.react
+
+react ^19.3.1
+    License: MIT
+    Source:  https://www.npmjs.com/package/react
+
+react-dom ^19.3.1
+    License: MIT
+    Source:  https://www.npmjs.com/package/react-dom
+
+==============================================================================
+BUILD AND TEST TOOLS
+==============================================================================
+
+Microsoft.AspNetCore.Mvc.Testing 8.0.34
+    License: MIT
+    Source:  https://www.nuget.org/packages/Microsoft.AspNetCore.Mvc.Testing
+
+Microsoft.NET.Test.Sdk 17.13.0
+    License: MIT
+    Source:  https://www.nuget.org/packages/Microsoft.NET.Test.Sdk
+
+xunit 2.9.3
+    License: Apache-2.0
+    Source:  https://www.nuget.org/packages/xunit
+
+xunit.runner.visualstudio 3.1.5
+    License: Apache-2.0
+    Source:  https://www.nuget.org/packages/xunit.runner.visualstudio
+
+pytest ==8.4.2
+    License: MIT
+    Source:  https://pypi.org/project/pytest/
+
+tauri-build 2.7.4
+    License: Apache-2.0 OR MIT
+    Source:  https://crates.io/crates/tauri-build
+
+@tauri-apps/cli ^2.12.4
+    License: Apache-2.0 OR MIT
+    Source:  https://www.npmjs.com/package/@tauri-apps/cli
+
+@types/node ^24.19.2
+    License: MIT
+    Source:  https://www.npmjs.com/package/@types/node
+
+@types/react ^19.3.0
+    License: MIT
+    Source:  https://www.npmjs.com/package/@types/react
+
+@types/react-dom ^19.3.0
+    License: MIT
+    Source:  https://www.npmjs.com/package/@types/react-dom
+
+@vitejs/plugin-react ^6.1.2
+    License: MIT
+    Source:  https://www.npmjs.com/package/@vitejs/plugin-react
+
+oxlint ^1.89.0
+    License: MIT
+    Source:  https://www.npmjs.com/package/oxlint
+
+typescript ~7.0.2
+    License: Apache-2.0
+    Source:  https://www.npmjs.com/package/typescript
+
+vite ^8.3.5
+    License: MIT
+    Source:  https://www.npmjs.com/package/vite
+
+==============================================================================
+AGENT COMMAND-LINE TOOLS
+==============================================================================
+
+Codex CLI, GitHub Copilot CLI, Antigravity CLI and GitHub CLI are installed by
+you and run as separate programs. They are not included here. Their own licenses
+and terms of service apply.
